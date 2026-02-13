@@ -20,7 +20,6 @@ bevy = { version = "0.18.0", default-features = false, features = [
     "gltf_animation",
     "bevy_scene",
     "std",
-    "async_executor",
     "bevy_log",
     "bevy_color",
     "bevy_image",
