@@ -28,7 +28,7 @@ bevy = { version = "0.18.0", default-features = false, features = [
 ] }
 bitfield = "0.19.4"
 interpolation = { version = "0.3", optional = true }
-thiserror = "2.0.18"
+thiserror = "2"
 nonmax = "0.5"
 itertools = { version = "0.14", optional = true }
 wgpu = "27.0.1"
