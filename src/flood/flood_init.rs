@@ -1,7 +1,7 @@
 use std::ops::Range;
 
-use bevy::camera::visibility::RenderLayers;
 use bevy::camera::Viewport;
+use bevy::camera::visibility::RenderLayers;
 use bevy::prelude::*;
 use bevy::render::camera::ExtractedCamera;
 use bevy::render::mesh::allocator::MeshAllocator;
@@ -158,10 +158,6 @@ impl<'w> FloodInitPass<'w> {
         range: Range<usize>,
         output: &CachedTexture,
     ) {
-        render_context
-            .command_encoder()
-            .clear_texture(&output.texture, &ImageSubresourceRange::default());
-
         let color_attachment = RenderPassColorAttachment {
             view: &output.default_view,
             depth_slice: None,
